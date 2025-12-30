@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Node / misc
+node_modules/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Project runtime data
+storage/
+*.log
+
+# Docker
+*.pid
